@@ -1,0 +1,17 @@
+# Assembly build artifacts
+*.o
+*.obj
+*.lst
+*.map
+*.sym
+
+# Editor backup files
+*~
+*.bak
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
